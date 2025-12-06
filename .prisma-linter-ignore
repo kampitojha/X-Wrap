@@ -1,0 +1,7 @@
+# Prisma Schema Linter Ignore
+# The linter shows Prisma 7 warnings, but we're using Prisma 5.x
+# The schema is correct for Prisma 5 - url in datasource is valid
+# This is a known false positive from the linter
+
+prisma/schema.prisma
+
